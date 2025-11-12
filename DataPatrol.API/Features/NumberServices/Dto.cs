@@ -1,9 +1,5 @@
 ﻿namespace DataPatrol.API.Features.NumberServices
 {
-    //public class Dto
-    //{
-
-    //}
 
 
     /// <summary>Payload wrapper to match the exact response shape.</summary>
